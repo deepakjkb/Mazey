@@ -1,0 +1,1 @@
+Mazey - AI Homework Generator
